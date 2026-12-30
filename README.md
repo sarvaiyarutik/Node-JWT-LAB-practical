@@ -255,33 +255,44 @@ The following screenshots document the main API operations. Add your actual Post
 
 ### 1. Add User
 
-![Add User API request and response](./screenshots/01-add-user.png)
+<img width="1566" height="1017" alt="Screenshot 2026-12-30 143315" src="https://github.com/user-attachments/assets/46b60767-ef2e-4f27-b8b9-545cbecebe97" />
+
 
 ### 2. Get All Users
+<img width="1561" height="993" alt="Screenshot 2026-12-30 143743" src="https://github.com/user-attachments/assets/5adffeaa-e5ec-4545-bb38-014c1cd0d436" />
 
-![Get All Users API request and response](./screenshots/02-get-all-users.png)
-
+  
 ### 3. Delete User
 
-![Delete User API request and response](./screenshots/03-delete-user.png)
+<img width="1590" height="1017" alt="Screenshot 2026-12-30 145322" src="https://github.com/user-attachments/assets/042714c6-369a-4a0d-9089-170a662b4a9f" />
+
 
 ### 4. Login
 
-![Login API request and JWT response](./screenshots/04-login.png)
+<img width="1575" height="992" alt="Screenshot 2026-12-30 143732" src="https://github.com/user-attachments/assets/c45acf39-01ef-4901-9ab7-7db618cc50ef" />
+
 
 ### 5. Auth Login
 
-![Authenticated Login API request and response](./screenshots/05-auth-login.png)
+<img width="1590" height="1006" alt="Screenshot 2026-12-30 145227" src="https://github.com/user-attachments/assets/d0d4b253-5bb2-4f97-910a-0c997c16dca6" />
+
 
 ### 6. Logout
 
-![Logout API request and response](./screenshots/06-logout.png)
+<img width="1575" height="985" alt="Screenshot 2026-12-30 145536" src="https://github.com/user-attachments/assets/8c349ef3-3b59-4d78-a685-4eaadfba845a" />
+
+
+### 7. Update 
+
+<img width="1570" height="1005" alt="Screenshot 2026-12-30 145050" src="https://github.com/user-attachments/assets/d7d26965-eb95-46b0-ac14-aa24993af371" />
+
 
 ## MongoDB Atlas Screenshot
 
 Add a screenshot of your MongoDB Atlas database/collection below. Make sure it does not expose credentials or connection strings.
 
-![MongoDB Atlas database and users collection](./screenshots/07-mongodb-atlas.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-30 145913" src="https://github.com/user-attachments/assets/fda1731a-4b7d-4512-9191-eda6bf09a231" />
+
 
 ## Authentication Flow
 
