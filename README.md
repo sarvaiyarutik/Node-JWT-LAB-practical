@@ -255,36 +255,36 @@ The following screenshots document the main API operations. Add your actual Post
 
 ### 1. Add User
 
-<img width="1566" height="1017" alt="Screenshot 2026-12-30 143315" src="https://github.com/user-attachments/assets/46b60767-ef2e-4f27-b8b9-545cbecebe97" />
+<img width="1917" height="1078" alt="Screenshot 2027-01-01 092205" src="https://github.com/user-attachments/assets/a7dfbd19-5237-493e-8d82-cb76f64b30ef" />
 
 
 ### 2. Get All Users
-<img width="1561" height="993" alt="Screenshot 2026-12-30 143743" src="https://github.com/user-attachments/assets/5adffeaa-e5ec-4545-bb38-014c1cd0d436" />
+<img width="1580" height="1017" alt="Screenshot 2027-01-01 092306" src="https://github.com/user-attachments/assets/c645d3e0-2363-42af-a6cb-5d04cea02bb3" />
 
   
 ### 3. Delete User
 
-<img width="1590" height="1017" alt="Screenshot 2026-12-30 145322" src="https://github.com/user-attachments/assets/042714c6-369a-4a0d-9089-170a662b4a9f" />
+  <img width="1586" height="1020" alt="Screenshot 2027-01-01 093136" src="https://github.com/user-attachments/assets/dd9ed632-63db-44ba-8cc9-e9280720bc4d" />
 
 
 ### 4. Login
 
-<img width="1575" height="992" alt="Screenshot 2026-12-30 143732" src="https://github.com/user-attachments/assets/c45acf39-01ef-4901-9ab7-7db618cc50ef" />
+<img width="1586" height="1002" alt="Screenshot 2027-01-01 092425" src="https://github.com/user-attachments/assets/a1081a74-0507-451f-9c75-6c9115d71823" />
 
 
 ### 5. Auth Login
 
-<img width="1590" height="1006" alt="Screenshot 2026-12-30 145227" src="https://github.com/user-attachments/assets/d0d4b253-5bb2-4f97-910a-0c997c16dca6" />
+<img width="1577" height="965" alt="Screenshot 2027-01-01 092719" src="https://github.com/user-attachments/assets/18b5804a-ddac-417d-ac15-207f625081ae" />
 
 
 ### 6. Logout
 
-<img width="1575" height="985" alt="Screenshot 2026-12-30 145536" src="https://github.com/user-attachments/assets/8c349ef3-3b59-4d78-a685-4eaadfba845a" />
+<img width="1576" height="982" alt="Screenshot 2027-01-01 092820" src="https://github.com/user-attachments/assets/a4395034-b6d4-40d4-84ef-bdfb152d8823" />
 
 
 ### 7. Update 
 
-<img width="1570" height="1005" alt="Screenshot 2026-12-30 145050" src="https://github.com/user-attachments/assets/d7d26965-eb95-46b0-ac14-aa24993af371" />
+<img width="1917" height="1078" alt="Screenshot 2027-01-01 092630" src="https://github.com/user-attachments/assets/b2ac9e10-a6f9-41de-b6f0-67eb0de177e0" />
 
 
 ## MongoDB Atlas Screenshot
@@ -293,6 +293,14 @@ Add a screenshot of your MongoDB Atlas database/collection below. Make sure it d
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-30 145913" src="https://github.com/user-attachments/assets/fda1731a-4b7d-4512-9191-eda6bf09a231" />
 
+
+## Project Video 
+
+https://drive.google.com/file/d/1FdznNf1yLjwY4xmc3BA4AhRxBtKnag5R/view?usp=sharing
+
+## Render URL 
+
+https://node-jwt-lab-practical.onrender.com
 
 ## Authentication Flow
 
